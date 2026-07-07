@@ -44,6 +44,12 @@ devSearcher/
 ├── favicon/
 │   └── logo.png
 │
+├── preview/
+│   ├── screenshot1.png
+│   ├── screenshot2.png
+│   ├── screenshot3.png
+│   └── screenshot4.png
+│
 ├── scripts/
 │   └── script.js
 │
@@ -67,10 +73,13 @@ devSearcher/
 
 ## 📸 Preview
 
-- ./preview/screenshot1.png
-./preview/screenshot2.png
-- ./preview/screenshot3.png
-./preview/screenshot4.png
+| Home | Search Result |
+|------|---------------|
+| ![](./preview/screenshot1.png) | ![](./preview/screenshot2.png) |
+
+| Profile Details | User Not Found |
+|-----------------|----------------|
+| ![](./preview/screenshot3.png) | ![](./preview/screenshot4.png) |
 
 
 
