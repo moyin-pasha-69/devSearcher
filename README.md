@@ -77,7 +77,7 @@ devSearcher/
 |------|---------------|
 | ![](./preview/screenshot1.png) | ![](./preview/screenshot2.png) |
 
-| Profile Details | User Not Found |
+| User Not Found | Empty Search bar Search |
 |-----------------|----------------|
 | ![](./preview/screenshot3.png) | ![](./preview/screenshot4.png) |
 
