@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer components {
+  .info-box {
+    @apply flex flex-col items-center sm:items-start sm:flex-row justify-between gap-4;
+  }
+
+  .hasData {
+    @apply text-gray-300 hover:text-white cursor-pointer;
+  }
+
+  .notHasData {
+    @apply text-gray-500;
+  }
+
+  .loader-animation {
+    @apply max-w-xs w-full flex mx-auto  flex-col items-center gap-4;
+  }
+}

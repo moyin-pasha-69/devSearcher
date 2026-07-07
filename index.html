@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>defSearcher</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <script
+      src="https://kit.fontawesome.com/cccffbd662.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="shortcut icon" href="./favicon/logo.png" type="image/x-icon" />
+  </head>
+  <body class="bg-[#111C2F] font-mono">
+    <div
+      class="flex justify-center items-center gap-4 flex-col max-w-sm md:max-w-2xl w-full mx-auto font-sans px-2"
+    >
+      <header class="w-full mt-20">
+        <h1 class="font-bold text-white text-lg">devSearcher</h1>
+      </header>
+
+      <main class="w-full flex flex-col gap-4 mb-4">
+        <!-- search bar -->
+        <form
+          id="form"
+          class="search-section flex justify-between items-center w-full bg-[#1A2A48] py-2 px-2 rounded-xl"
+        >
+          <div class="flex gap-3 items-center w-full">
+            <label for="userName"
+              ><i
+                class="fa-brands fa-sistrix text-2xl text-[#005D9E] hover:text-[#0061FD] cursor-pointer"
+              ></i
+            ></label>
+            <input
+              type="text"
+              name="userName"
+              id="userName"
+              placeholder="Search GitHub username..."
+              class="outline-none border-none placeholder:text-gray-500 bg-[#122B48] text-white w-full"
+            />
+          </div>
+
+          <div
+            class="flex justify-center items-center bg-[#0061FD] text-sm px-2 py-1 rounded-sm active:bg-[#0061fde6] cursor-pointer ml-4"
+          >
+            <button
+              id="search-btn"
+              class="text-sm text-white font-mono cursor-pointer"
+            >
+              Search
+            </button>
+          </div>
+        </form>
+
+        <!-- profile info -->
+        <section
+          id="show-data-box"
+          class="show-profile-data bg-[#122B48] rounded-md p-8 hidden"
+        >
+          <!-- profile-pic -->
+        </section>
+
+        <!-- loader animation -->
+        <section
+          class="show-profile-data bg-[#122B48] rounded-md p-8 hidden"
+          id="loader-section"
+        >
+          <div class="loader-animation">
+            <div
+              class="border-8 text-gray-400/60 border-t-8 border-t-blue-500 animate-spin w-30 rounded-full h-30"
+            ></div>
+            <p class="text-sky-500 font-mono text-xs animate-pulse mx-10">
+              Loading Profile...
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./scripts/script.js"></script>
+  </body>
+</html>
