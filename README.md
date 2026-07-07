@@ -61,11 +61,17 @@ devSearcher/
 
 ## 🚀 Getting Started
 
-###Live link:
+### Live link: https://moyin-pasha-69.github.io/devSearcher/
 
 
 
 ## 📸 Preview
+
+- ./preview/screenshot1.png
+./preview/screenshot2.png
+- ./preview/screenshot3.png
+./preview/screenshot4.png
+
 
 
 
@@ -108,8 +114,8 @@ https://api.github.com/users/{username}
 
 **Moyin Pasha**
 
-GitHub: https://github.com/moyin-pasha-69
-Linked: https://www.linkedin.com/in/moyin-pasha-7a68aa330/
+- GitHub: https://github.com/moyin-pasha-69
+- Linked: https://www.linkedin.com/in/moyin-pasha-7a68aa330/
 
 ---
 
